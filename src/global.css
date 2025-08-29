@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer utilities {
+  .sidebar-container {
+    @apply w-[280px] overflow-auto top-0 left-0 bottom-0 h-full flex-column border-r-[1px] border-r-[#E9ECF2];
+  }
+  .login-container {
+    @apply relative flex items-center justify-center h-screen w-screen bg-primary-blue-50;
+  }
+  .header-container {
+    @apply w-screen md:w-full flex py-[15px] px-[30px] sticky top-0 justify-between bg-white text-primary-black-950 border-b-[1px] border-b-[#E9ECF2] z-40;
+  }
+  .green-chip {
+    @apply bg-chip-green-100 text-chip-green-300 border border-chip-green-300;
+  }
+  .blue-chip {
+    @apply text-primary-blue-800 bg-primary-blue-100 border border-primary-blue-800;
+  }
+  .table-header {
+    @apply !border !border-primary-blue-100 !text-primary-black-600 break-words whitespace-normal !break-all;
+  }
+  .flex-center {
+    @apply !flex !justify-center !items-center;
+  }
+  .flex-column {
+    @apply flex flex-col;
+  }
+  .flex-between-center {
+    @apply flex items-center justify-between;
+  }
+}
